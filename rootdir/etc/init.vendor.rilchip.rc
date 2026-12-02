@@ -24,6 +24,9 @@ service irsc_util_oem /vendor/bin/irsc_util "/vendor/etc/sec_config_oem"
     user root
     oneshot
 
+on property:init.svc.irsc_util_oem=stopped
+    start vendor.qmuxd
+
 on boot
     chown radio radio /dev/umts_ipc0
     chown radio radio /dev/umts_boot0
