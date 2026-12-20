@@ -51,6 +51,22 @@ PRODUCT_PACKAGES += \
     libprotobuf-cpp-full \
     secril_config_svc
 
+# Legacy Radio & Netd Vendor Libraries
+PRODUCT_PACKAGES += \
+    android.hardware.radio@1.0.vendor \
+    android.hardware.radio@1.1.vendor \
+    android.hardware.radio@1.2.vendor \
+    android.hardware.radio.deprecated@1.0.vendor \
+    android.system.net.netd@1.0.vendor \
+    android.system.net.netd@1.1.vendor \
+    libandroid_net.vendor \
+    libnetutils.vendor \
+    libnetd_client.vendor
+
+# IRadio 1.4 Legacy Wrapper
+PRODUCT_PACKAGES += \
+    android.hardware.radio@1.4-service.legacy
+
 # Opt in to the narrowly scoped idle primary route restore, as on the SM-T820 Wi-Fi product.
 PRODUCT_SYSTEM_PROPERTIES += \
     audio.legacy_restore_idle_primary=true
